@@ -1,0 +1,72 @@
+a{
+    color: antiquewhite;
+    padding-right: 100px;
+    font-size: 40px;
+    text-decoration: underline;
+    
+}
+p{
+    font-size: larger;
+}
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: hsl(0, 0%, 5%);
+}
+
+#calc{
+font-family: 'Courier New', Courier, monospace;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #1e1e1e;
+    border-radius: 16px;
+    max-width: 500px;
+    overflow: hidden;
+
+
+}
+#display1{
+    color: rgb(230, 120, 11);
+    width: 100%;
+    padding: 20px;
+    font-size: 5rem;
+    text-align: left;
+    border: none;
+    background-color: hsl(0, 0%, 22%);
+}
+#keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 10px;
+}
+button{
+    width: 100px;
+    height: 100px;
+    border-radius:  50px;
+    border: none;
+    background-color: #333333;
+    color: rgb(230, 120, 11);
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+
+}
+button:hover{
+    background-color: #4a4949;
+}
+button:active{
+    background-color: #666666;
+}
+.operator-btn{
+    background-color: rgb(230, 120, 11);
+    color: rgb(88, 46, 0);
+}
+.operator-btn:hover{
+    background-color: rgb(255, 153, 51);
+}
+.operator-btn:active{
+    background-color: hsl(30, 100%, 70%);
+}
