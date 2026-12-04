@@ -1,0 +1,18 @@
+@font-face {
+    font-family: "minecraft";
+    src: url("fonts/Monocraft-ttf/weights/Monocraft-SemiBold.ttf") format("truetype");
+}
+
+body {
+    background: #222222;
+    color: #ffffff;
+    font-family: "minecraft", monospace;
+}
+
+h1, h2, h3, h4, h5, p, pre {
+    font-weight: normal;
+}
+a {
+    color: #ff0000;
+    text-decoration: wavy underline;
+}
